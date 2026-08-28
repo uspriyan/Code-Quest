@@ -11,13 +11,10 @@ app = Flask(__name__)
 CORS(app)
 
 DB_USER = "USP"
-DB_PASSWORD = "211916"
-DB_DSN = "localhost:1521/XE"
+DB_PASSWORD = "YYYYY"
+DB_DSN = "XXXXXXXXX"
 
-# ==============================================================================
 # GOOGLE AI STUDIO (GEMINI) API KEY PLACEHOLDER
-# Replace "INCLUDE YOUR API HERE" with your actual Google AI Studio API key
-# ==============================================================================
 GEMINI_API_KEY = "AQ.Ab8RN6Jh3BLeftUeAwIE7Wrahmvrqw_C1cTPDj70yJwgycY0Hw"
 
 # HARDCODED FALLBACK QUIZZES (Used if API fails, times out, or has no key)
