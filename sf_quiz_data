@@ -1,3 +1,0 @@
-"QUESTION_ID","TRACK_ROLE","QUESTION_TEXT","OPTION_A","OPTION_B","OPTION_C","OPTION_D","CORRECT_OPTION_INDEX","EXPLANATION"
-1,"frontend","Which React hook is best suited for running a side effect once on component mount?","useEffect with an empty dependency array","useState with initial callback","useMemo with null","useCallback with dependency array",0,"Passing an empty dependency array [] to useEffect ensures it runs only once after initial mount."
-2,"backend","Which data structure typically underlies an index in relational databases for fast lookups?","Singly Linked List","B-Tree / B+ Tree","Array Stack","Queue Buffer",1,"B+ Trees maintain balanced logarithmic search time O(log N) for ranged queries and lookups."
