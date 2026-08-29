@@ -1,0 +1,4 @@
+"ARSENAL_ID","USER_ID","WEAPON_NAME","SKILL_CATEGORY","RARITY","DESCRIPTION","UNLOCK_CONDITION"
+1,1,"Communication Crossbow","Soft Skills & Teamwork","Epic","Strikes with precision during peer-to-peer interviews.","Unlocked by maintaining a 4.5+ rating in Mock Sparring."
+2,1,"Broadsword of Logic","Data Structures & Algorithms","Legendary","Cleaves through complex arrays and graphs.","Unlocked by defeating 50 Medium difficulty Bosses."
+3,1,"Shield of System Design","Scalability & Architecture","Rare","Defends against bottlenecks and single points of failure.","Unlocked by passing the Knowledge Trials: Systems."

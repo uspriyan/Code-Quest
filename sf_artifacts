@@ -1,0 +1,3 @@
+"ARTIFACT_ID","USER_ID","TITLE","DESCRIPTION","TAGS","CREATION_DATE","VERIFIED","PARTY_SIZE"
+1,1,"Real-time Collaboration Canvas","A synchronized whiteboard application allowing real-time multi-user drawing and architectural planning.","React,Node.js,WebSockets",12-07-26,1,3
+2,1,"Distributed In-Memory Cache","High throughput key-value store built with multi-threaded LRU eviction policies.","C++,Concurrency,Redis",01-08-26,1,1
